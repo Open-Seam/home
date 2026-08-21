@@ -5,12 +5,12 @@ import { site } from '../data/site';
 
 <Base
   title="About"
-  description="Open Seam is Joe. One person. A Rebuild you can see before you pay."
+  description={`${site.name} is Joe. One person. A Rebuild you can see before you pay.`}
   path="/about"
 >
   <div class="wrap">
     <section class="page-hero">
-      <h1>Open Seam</h1>
+      <h1>{site.name}</h1>
       <p class="lede">
         A seam left open is honest construction. You can see where the pieces meet. A rebuilt site
         should work the same way — still your business, nothing glossy papered over the join.
@@ -25,7 +25,7 @@ import { site } from '../data/site';
         </div>
         <div class="prose">
           <p>
-            I am {site.person}. Open Seam is me. I rebuild websites that no longer fit the business —
+            I am {site.person}. {site.name} is me. I rebuild websites that no longer fit the business —
             shops, practices, plants, markets — and I leave them looking like themselves. Same name.
             Same facts. Pages a stranger can actually use.
           </p>

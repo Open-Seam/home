@@ -10,45 +10,47 @@ const care = plans.find((plan) => plan.common) ?? plans[0];
 
 <Base title={site.name} description={site.lede} path="/">
   <div class="wrap">
-    <section class="hero">
-      <div>
-        <h1>
-          Still your business.<br />
-          You see it before<br />
-          you pay.
-        </h1>
-        <p class="lede">{site.lede}</p>
-        <div class="actions">
-          <a class="btn" href="/contact">Start a Rebuild →</a>
-          <a class="btn btn-ghost" href={`mailto:${site.email}`}>Or email {site.email}</a>
+    <div class="deal">
+      <section class="hero">
+        <div>
+          <h1>
+            Still your business.<br />
+            You see it before<br />
+            you pay.
+          </h1>
+          <p class="lede">{site.lede}</p>
+          <div class="actions">
+            <a class="btn" href="/contact">Start a Rebuild →</a>
+            <a class="btn btn-ghost" href={`mailto:${site.email}`}>Or email {site.email}</a>
+          </div>
         </div>
-      </div>
-      <aside class="price-plate">
-        <p class="price-caption">One published price</p>
-        <p class="price-num">{money(prices.typical)}</p>
-        <p class="price-copy">
-          <span>{prices.typicalLabel}</span>
-          <span>{prices.typicalNote}</span>
-          <span>about a week</span>
-        </p>
-        <p class="price-fine">
-          Long sites and catalogues get a number first, then that number holds — up to {money(prices.larger)}.
-        </p>
-      </aside>
-    </section>
+        <aside class="price-plate">
+          <p class="price-caption">One published price</p>
+          <p class="price-num">{money(prices.typical)}</p>
+          <p class="price-copy">
+            <span>{prices.typicalLabel}</span>
+            <span>{prices.typicalNote}</span>
+            <span>about a week</span>
+          </p>
+          <p class="price-fine">
+            Long sites and catalogues get a number first, then that number holds — up to {money(prices.larger)}.
+          </p>
+        </aside>
+      </section>
 
-    <h2 class="sr-only">How a Rebuild works</h2>
-    <ol class="steps">
-      {
-        steps.map((step, i) => (
-          <li>
-            <span class="step-num">{i + 1}.</span>
-            <h2>{step.title}</h2>
-            <p>{step.body}</p>
-          </li>
-        ))
-      }
-    </ol>
+      <h2 class="sr-only">How a Rebuild works</h2>
+      <ol class="steps">
+        {
+          steps.map((step, i) => (
+            <li>
+              <span class="step-num">{i + 1}.</span>
+              <h2>{step.title}</h2>
+              <p>{step.body}</p>
+            </li>
+          ))
+        }
+      </ol>
+    </div>
   </div>
 
   <section class="band" id="care">

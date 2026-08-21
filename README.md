@@ -1,4 +1,4 @@
-# Open Seam
+# Open Seam Studio
 
 Studio site for [openseam.studio](https://openseam.studio) — Joe. Rebuilds of outdated business websites. The Owner sees the Rebuild before they pay.
 

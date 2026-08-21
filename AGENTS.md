@@ -1,4 +1,4 @@
-# Open Seam
+# Open Seam Studio
 
 Read `CONTEXT.md` for the language of this studio.
 

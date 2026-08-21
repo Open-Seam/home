@@ -1,5 +1,5 @@
 export const site = {
-  name: 'Open Seam',
+  name: 'Open Seam Studio',
   person: 'Joe',
   email: 'hello@openseam.studio',
   domain: 'openseam.studio',

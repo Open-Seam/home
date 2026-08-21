@@ -1,5 +1,5 @@
 ---
-name: Open Seam
+name: Open Seam Studio
 description: Independent-studio site. One blue, a display serif, a published price.
 colors:
   ground: "#eceae6"
@@ -71,7 +71,7 @@ components:
     padding: "0.7rem 0.8rem"
 ---
 
-# Design System: Open Seam
+# Design System: Open Seam Studio
 
 ## Overview
 
@@ -116,7 +116,7 @@ Restrained: neutrals plus one blue. Color is a job, not decoration.
 **Character:** A high-optical-size display serif carries the offer and the published price. A workhorse grotesque runs nav, body, forms, and buttons. The pairing is conventional on purpose.
 
 ### Hierarchy
-- **Display** (600, `clamp(2.6rem, 5.4vw, 5.25rem)`, 1.04, tracking `-0.03em`): Home headline. Cap 6rem.
+- **Display** (600, `clamp(2.7rem, 5.6vw, 5.45rem)`, 1.02, tracking `-0.035em`): Home headline. Cap 6rem. Optical size 60. Three lines; do not wrap “Still your business.”
 - **Headline** (600, `clamp(1.8rem, 3vw, 2.4rem)`): band titles, About/Contact page titles slightly larger via page-hero.
 - **Title** (600, `1.35rem`): step titles, price-plate offer lines as stacked serif.
 - **Body** (400, `1.0625rem`, 1.55): lede, FAQs, About prose. Measure about `38rem`.
@@ -128,7 +128,7 @@ Restrained: neutrals plus one blue. Color is a job, not decoration.
 
 A single column inside `.frame`, padded by `--gutter` (`clamp(1.25rem, 4vw, 3.5rem)`; `1.35rem` below 560px). Content maxes at `72rem`. Header and footer hairlines go edge to edge; their type stays on the gutter.
 
-Home first viewport is a split: the sentence, lede, and two buttons on the left; the price plate on the right, stretched to that block’s height; three numbered steps in a row underneath. Below 860px the split, steps, plans, and price pair stack. Nav wraps. Primary buttons in `.actions` go full width; other buttons stay hug-content.
+Home first viewport is one Deal block: the sentence and the $1,500 at display strength, supporting plate type at Title scale, three numbered steps as a coda. Below 860px the split, steps, plans, and price pair stack. Nav wraps. Primary buttons in `.actions` go full width; other buttons stay hug-content. Care and FAQs stay quieter than this peak.
 
 **The First-Screen Rule.** At 1280×720 the Owner must be able to read the headline, the $1,500, the two actions, and all three step bodies without scrolling.
 
@@ -140,6 +140,12 @@ Mostly flat. Depth is tonal (plate on ground) plus one soft offset shadow on the
 - **Plate lift** (`0 10px 28px color-mix(in srgb, #181b1e 8%, transparent)`): only on `.price-plate`.
 
 **The One Lift Rule.** Do not shadow bands, FAQs, or plan columns. If everything lifts, nothing does.
+
+## Motion
+
+One authored moment: the published-price plate’s leading bar draws top to bottom, and the plate lift settles with it. The $1,500 is already there — the number does not wipe, count, or float in. Buttons acknowledge hover in 150ms. No section reveals, no scroll choreography, no second entrance.
+
+Respect `prefers-reduced-motion`: skip the bar draw and lift; keep the plate fully painted and keep the color change on buttons.
 
 ## Shapes
 
@@ -183,7 +189,7 @@ Controls and fields use a small radius (`0.45rem`). The price plate uses `0.5rem
 ### Don't:
 - **Don't** revive cloth, stitch, rail, or a visible seam as chrome.
 - **Don't** add Work, testimonials, or a likeness of Joe until they exist.
-- **Don't** use we, agency, or “the studio” as a name.
+- **Don't** use we, agency, or “the studio” in place of the name.
 - **Don't** put a kicker above a heading.
 - **Don't** apply the price plate’s leading bar to other containers.
 - **Don't** introduce Inter-as-display, Fraunces, Playfair, or a second accent.

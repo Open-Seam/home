@@ -1,17 +1,17 @@
-# Open Seam
+# Open Seam Studio
 
-Open Seam replaces outdated websites with a Rebuild the Owner can see before they pay, then optionally keeps the site under Care. Open Seam is Joe, speaking as I. Jobs start with a walk-in or a call. Vertical and geography are not constraints of the offer. This context is the studio itself — its offer, its customer, its site — not a client’s site.
+Open Seam Studio replaces outdated websites with a Rebuild the Owner can see before they pay, then optionally keeps the site under Care. Open Seam Studio is Joe, speaking as I. Jobs start with a walk-in or a call. Vertical and geography are not constraints of the offer. This context is the practice itself — its offer, its customer, its site — not a client’s site.
 
-Public copy must be original Open Seam voice. `buildwabisabi.com` was an early reference; do not reuse its sentences, section titles, FAQs, or distinctive phrases.
+Public copy must be original Open Seam Studio voice. `buildwabisabi.com` was an early reference; do not reuse its sentences, section titles, FAQs, or distinctive phrases.
 
 ## Language
 
-**Open Seam**:
-The studio. One person. Speaks as I. Public name Joe. Email hello@openseam.studio.
-_Avoid_: we, agency, the studio (as a name)
+**Open Seam Studio**:
+The practice. One person. Speaks as I. Public name Joe. Email hello@openseam.studio. Domain openseam.studio. Short form Open Seam is the same name.
+_Avoid_: we, agency, calling it “the studio” without the name
 
 **Joe**:
-The person who is Open Seam.
+The person who is Open Seam Studio.
 _Avoid_: the team, founder (as a substitute for the name)
 
 **Owner**:

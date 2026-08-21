@@ -14,7 +14,7 @@ Care is after a Rebuild, not why they came.
 
 ## Product Purpose
 
-This is the studio site for Open Seam. Open Seam is Joe, speaking as I.
+This is the studio site for Open Seam Studio. Open Seam Studio is Joe, speaking as I.
 
 The site exists so an Owner can understand the offer and start a job: a Rebuild of their live website that they can see finished before they pay, that still looks like their business, at a published price. After a Rebuild, they may take optional monthly Care. The site is theirs either way.
 
@@ -48,15 +48,15 @@ Confirmed:
 - Care $99 / Growth $199 / Partner $349 per month, as currently published. Care is the common plan.
 - Contact channels to publish: `hello@openseam.studio` and the contact form. Reply Monday–Friday.
 - Domain: openseam.studio.
-- Speak as I. Open Seam is one person, Joe.
+- Speak as I. Open Seam Studio is one person, Joe.
 - Same name, same facts. A Rebuild is not a rebrand.
 
 Language that must be used, from `CONTEXT.md`:
 
 | Term | Means | Avoid |
 |---|---|---|
-| Open Seam | The studio. One person. Speaks as I. Public name Joe. | we, agency, the studio (as a name) |
-| Joe | The person who is Open Seam | the team, founder (as a substitute for the name) |
+| Open Seam Studio | The practice. One person. Speaks as I. Public name Joe. Domain openseam.studio. | we, agency, calling it “the studio” without the name |
+| Joe | The person who is Open Seam Studio | the team, founder (as a substitute for the name) |
 | Owner | The buyer | client, niche, local-only |
 | Rebuild | One-shot replacement of a live website that keeps the business recognizable. What the Owner pays for, at a published price. | redesign, refresh, rebrand, on-ramp, the product you keep |
 | Speculative Rebuild | A Rebuild of a real business, produced before they have paid, used to walk in or to send. | imagined work, fake case study |
@@ -72,14 +72,14 @@ Undecided:
 
 ## Brand Commitments
 
-- Name: Open Seam. Person: Joe.
+- Name: Open Seam Studio. Person: Joe.
 - Email: hello@openseam.studio.
 - Voice: first person, direct, specific. No agency theater.
 - Meaning of the name, as written on the About page: a seam left open is honest construction. You can see where the pieces meet. A rebuilt site should work the same way — still the Owner’s business, nothing glossy papered over the join.
 - Headline currently on the site: “Still your business. You see it before you pay.”
 - Slogan: “Rebuilds for businesses that outgrew their site.” (Rebuilds, not redesigns.)
-- Public copy is original Open Seam voice. `buildwabisabi.com` was an early reference; do not reuse its sentences, section titles, FAQs, or distinctive phrases. Facts (prices, Care, channels, I-voice) stay; the wording does not.
-- Visual standing preference: the category standard independent-studio site, played straight, without irony or a smuggled seam/cloth motif. Craft bar: Squarespace small-business marketing, a competent local digital-agency site, and a polished freelance studio landing. Form is conventional; facts and voice stay Open Seam.
+- Public copy is original Open Seam Studio voice. `buildwabisabi.com` was an early reference; do not reuse its sentences, section titles, FAQs, or distinctive phrases. Facts (prices, Care, channels, I-voice) stay; the wording does not.
+- Visual standing preference: the category standard independent-studio site, played straight, without irony or a smuggled seam/cloth motif. Craft bar: Squarespace small-business marketing, a competent local digital-agency site, and a polished freelance studio landing. Form is conventional; facts and voice stay Open Seam Studio.
 
 ## Evidence on Hand
 
@@ -98,7 +98,7 @@ Do not invent:
 - Testimonials, quotes, press, metrics, or “they hired me” claims.
 - A photograph or likeness of Joe. The About page uses initials only.
 - Screenshots of live client sites.
-- A phone number or street address for Open Seam.
+- A phone number or street address for Open Seam Studio.
 - Additional Work presented as real until real Work exists.
 
 ## Product Principles
