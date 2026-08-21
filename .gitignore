@@ -1,0 +1,36 @@
+# build output
+dist/
+# generated types
+.astro/
+
+# dependencies
+node_modules/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# env
+.env
+.env.production
+
+# macOS
+.DS_Store
+
+# local agent / editor hooks
+.codex/
+.cursor/
+.grok/
+
+# Impeccable: keep the system, drop session debris
+.impeccable/config.local.json
+.impeccable/review/
+.impeccable/questions/
+.impeccable/decision/
+.impeccable/mocks/decision/
+.impeccable/mocks/home-b.webp
+.impeccable/mocks/home-b.webp.json
+.impeccable/mocks/home-c.webp
+.impeccable/mocks/home-c.webp.json

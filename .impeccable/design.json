@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-08-21T17:20:00.000Z",
+  "title": "Design System: Open Seam",
+  "extensions": {
+    "colorMeta": {
+      "accent": {
+        "role": "primary",
+        "displayName": "Action Blue",
+        "canonical": "#2881e0",
+        "tonalRamp": ["#0b2a52", "#123d73", "#1a5599", "#2170bf", "#2881e0", "#5a9ee6", "#8bb8ee", "#d4e6f8"]
+      },
+      "accent-soft": {
+        "role": "primary",
+        "displayName": "Step Blue",
+        "canonical": "#69abf0",
+        "tonalRamp": ["#16324f", "#21486e", "#2f6494", "#4a8bc9", "#69abf0", "#90c2f4", "#b7d8f8", "#e3f1fc"]
+      },
+      "ground": {
+        "role": "neutral",
+        "displayName": "Desk Ground",
+        "canonical": "#eceae6",
+        "tonalRamp": ["#2a2927", "#4a4845", "#6e6b66", "#9a9690", "#c4c0b9", "#eceae6", "#f4f3f0", "#fbfaf8"]
+      },
+      "plate": {
+        "role": "neutral",
+        "displayName": "Plate",
+        "canonical": "#f7f6f3",
+        "tonalRamp": ["#2c2b29", "#4e4c48", "#73706b", "#9f9c96", "#cdc9c2", "#e8e6e1", "#f7f6f3", "#fcfcfb"]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#181b1e",
+        "tonalRamp": ["#181b1e", "#2c3136", "#454b52", "#6a7178", "#9aa1a8", "#c5c9cd", "#e4e6e8", "#f4f5f6"]
+      },
+      "mute": {
+        "role": "neutral",
+        "displayName": "Mute",
+        "canonical": "color-mix(in srgb, #181b1e 72%, #eceae6)",
+        "tonalRamp": ["#181b1e", "#3a3c3d", "#5c5d5c", "#7e7e7b", "#a1a09b", "#c4c3bd", "#e4e3de", "#eceae6"]
+      },
+      "on-accent": {
+        "role": "neutral",
+        "displayName": "On Accent",
+        "canonical": "#f7f6f3",
+        "tonalRamp": ["#eceae6", "#f0efec", "#f4f3f0", "#f7f6f3", "#f9f8f6", "#fbfaf8", "#fdfcfb", "#ffffff"]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Line",
+        "canonical": "color-mix(in srgb, #181b1e 14%, transparent)",
+        "tonalRamp": ["#181b1e", "#4a4c4e", "#7c7e7f", "#aeafb0", "#d5d5d4", "#e4e3e0", "#eceae6", "#f7f6f3"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Home headline only. Cap 6rem." },
+      "headline": { "displayName": "Headline", "purpose": "Band titles and page titles." },
+      "title": { "displayName": "Title", "purpose": "Step titles and price-plate offer lines." },
+      "body": { "displayName": "Body", "purpose": "Lede, FAQs, About prose." },
+      "label": { "displayName": "Label", "purpose": "Primary nav, uppercase tracked." }
+    },
+    "shadows": [
+      {
+        "name": "plate-lift",
+        "value": "0 10px 28px color-mix(in srgb, #181b1e 8%, transparent)",
+        "purpose": "Only on the published-price plate."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Plate entrance. Gated by prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      { "name": "stack", "value": "860px" },
+      { "name": "compact", "value": "560px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The action: tell me about your site.",
+      "html": "<button class=\"ds-btn-primary\">Tell me about your site →</button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; min-height: 2.7rem; padding: 0.55rem 1.05rem; border: 1px solid #2881e0; border-radius: 0.45rem; background: #2881e0; color: #f7f6f3; font: 600 0.95rem/1.2 \"Libre Franklin\", system-ui, sans-serif; letter-spacing: -0.01em; cursor: pointer; } .ds-btn-primary:hover { background: color-mix(in srgb, #2881e0 86%, #181b1e); border-color: transparent; } .ds-btn-primary:focus-visible { outline: 2px solid #2881e0; outline-offset: 3px; }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Secondary action, usually the email.",
+      "html": "<a class=\"ds-btn-ghost\" href=\"mailto:hello@openseam.studio\">Or email hello@openseam.studio</a>",
+      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; justify-content: center; min-height: 2.7rem; padding: 0.55rem 1.05rem; border: 1px solid color-mix(in srgb, #181b1e 22%, transparent); border-radius: 0.45rem; background: transparent; color: #181b1e; font: 600 0.95rem/1.2 \"Libre Franklin\", system-ui, sans-serif; text-decoration: none; } .ds-btn-ghost:hover { background: #f7f6f3; border-color: #181b1e; }"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Contact fields on plate, line border.",
+      "html": "<label class=\"ds-field\">Your name<input class=\"ds-input\" type=\"text\" /></label>",
+      "css": ".ds-field { display: grid; gap: 0.35rem; font: 600 0.92rem/1.3 \"Libre Franklin\", system-ui, sans-serif; color: #181b1e; } .ds-input { width: 100%; padding: 0.7rem 0.8rem; border: 1px solid color-mix(in srgb, #181b1e 14%, transparent); border-radius: 0.45rem; background: #f7f6f3; font: 400 1.0625rem/1.55 \"Libre Franklin\", system-ui, sans-serif; caret-color: #2881e0; } .ds-input:focus { outline: 2px solid #2881e0; outline-offset: 1px; border-color: transparent; } .ds-input:user-invalid { border-color: color-mix(in srgb, #9b2c2c 70%, #181b1e); }"
+    },
+    {
+      "name": "Primary Nav",
+      "kind": "nav",
+      "refersTo": "nav",
+      "description": "Wordmark plus Home About Contact. No Work.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-wordmark\" href=\"/\">Open Seam</a><a href=\"/\" aria-current=\"page\">Home</a><a href=\"/about\">About</a><a href=\"/contact\">Contact</a></nav>",
+      "css": ".ds-nav { display: flex; align-items: center; gap: 1.6rem; font: 600 0.72rem/1 \"Libre Franklin\", system-ui, sans-serif; letter-spacing: 0.12em; text-transform: uppercase; } .ds-nav a { color: color-mix(in srgb, #181b1e 72%, #eceae6); text-decoration: none; } .ds-nav a[aria-current=\"page\"], .ds-nav a:hover { color: #181b1e; } .ds-wordmark { font: 600 1.2rem/1 \"Source Serif 4\", Palatino, serif; letter-spacing: -0.02em; text-transform: none; color: #181b1e; }"
+    },
+    {
+      "name": "Price Plate",
+      "kind": "card",
+      "refersTo": "price-plate",
+      "description": "The published $1,500. Signature surface, not a generic card.",
+      "html": "<aside class=\"ds-price-plate\"><p class=\"ds-price-caption\">One flat price</p><p class=\"ds-price-num\">$1,500</p><p class=\"ds-price-copy\">Most Rebuilds<br>six to ten pages, flat<br>about a week</p></aside>",
+      "css": ".ds-price-plate { background: #f7f6f3; border-left: 6px solid #69abf0; border-radius: 0.5rem; overflow: hidden; padding: 1.85rem 1.6rem 1.7rem 1.7rem; box-shadow: 0 10px 28px color-mix(in srgb, #181b1e 8%, transparent); color: #181b1e; } .ds-price-caption { margin: 0; font: 400 0.95rem/1.4 \"Libre Franklin\", system-ui, sans-serif; color: color-mix(in srgb, #181b1e 72%, #eceae6); } .ds-price-num { margin: 0.35rem 0 0.7rem; font: 600 clamp(3.2rem, 5vw, 4.4rem)/1 \"Source Serif 4\", Palatino, serif; letter-spacing: -0.03em; } .ds-price-copy { margin: 0; font: 600 clamp(1.7rem, 2.5vw, 2.2rem)/1.18 \"Source Serif 4\", Palatino, serif; letter-spacing: -0.025em; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The independent studio, played straight",
+    "overview": "This is the category-standard studio site executed without irony: off-white ground, one blue, a display serif for the sentence and the number, a grotesque for everything that navigates or labels. Craft is the finish of Squarespace marketing, a competent local digital-agency site, and a polished freelance studio landing — type, space, hierarchy, one obvious action — not their layouts and not a portfolio grid.\n\nThe cloth-and-seam rendering is retired. A seam left open remains a verbal idea on About, not a chrome motif. Work is omitted from the public IA until real Work exists.",
+    "keyCharacteristics": [
+      "Light ground, daytime desk light",
+      "One blue, used for action and step numerals",
+      "Source Serif 4 for the offer; Libre Franklin for UI",
+      "Hairlines and a single lifted plate, not a card system",
+      "No kickers, no Work nav, no we"
+    ],
+    "rules": [
+      { "name": "The One Blue Rule", "body": "There is one accent family. Do not add a second brand color, a gold, or a terracotta. If it is not ink, ground, plate, or this blue, it does not ship.", "section": "colors" },
+      { "name": "The No-Gray Rule", "body": "Secondary text is ink mixed into ground. A #666 or gray token is a defect.", "section": "colors" },
+      { "name": "The Sentence Rule", "body": "Headings carry their own weight. Do not add a kicker or eyebrow above them.", "section": "typography" },
+      { "name": "The First-Screen Rule", "body": "At 1280×720 the Owner must be able to read the headline, the $1,500, the two actions, and all three step bodies without scrolling.", "section": "layout" },
+      { "name": "The One Lift Rule", "body": "Do not shadow bands, FAQs, or plan columns. If everything lifts, nothing does.", "section": "elevation" },
+      { "name": "The Plate Bar Rule", "body": "A 6px blue leading bar belongs only to the published-price plate, where the approved Home comp put it. It is not a card, list, or alert pattern.", "section": "shapes" }
+    ],
+    "dos": [
+      "Do speak as I. Put the published price on the first screen.",
+      "Do keep Home / About / Contact as the public nav until real Work exists.",
+      "Do mix mute from ink and ground.",
+      "Do theme selection, caret, focus rings, and scrollbars from the palette."
+    ],
+    "donts": [
+      "Don't revive cloth, stitch, rail, or a visible seam as chrome.",
+      "Don't add Work, testimonials, or a likeness of Vincent until they exist.",
+      "Don't use we, agency, or “the studio” as a name.",
+      "Don't put a kicker above a heading.",
+      "Don't apply the price plate’s leading bar to other containers.",
+      "Don't introduce Inter-as-display, Fraunces, Playfair, or a second accent."
+    ]
+  }
+}

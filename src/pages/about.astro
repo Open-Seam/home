@@ -1,0 +1,55 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../data/site';
+---
+
+<Base
+  title="About"
+  description="Open Seam is Vincent B. One person. Rebuilds you can see before you pay."
+  path="/about"
+>
+  <div class="wrap">
+    <section class="page-hero">
+      <h1>Open Seam</h1>
+      <p class="lede">
+        A seam left open is honest construction. You can see where the pieces meet. A rebuilt site
+        should work the same way — still your business, nothing glossy papered over the join.
+      </p>
+    </section>
+
+    <section class="band band-flush">
+      <div class="split">
+        <div>
+          <div class="initials" aria-hidden="true">VB</div>
+          <p class="about-person">{site.person}</p>
+        </div>
+        <div class="prose">
+          <p>
+            I am {site.person}. Open Seam is me. I rebuild outdated websites for small businesses —
+            shops, practices, plants, markets — and I keep them recognizable. Same name. Same facts.
+            A site people can actually use.
+          </p>
+          <p>
+            Most small-business sites are built to impress the owner. They open with a stock photo,
+            three matching boxes, and a sentence about being passionate about excellence. Nobody who
+            is trying to hire a welder or book a cleaning reads any of it.
+          </p>
+          <p>
+            I build the site before asking you to commit to it. You get a link, you look at the
+            finished thing, and then you decide. That costs me a week when someone says no. It saves
+            you from buying something you have only seen described.
+          </p>
+          <p>
+            There is no discovery phase. A walk-in or a call about what the business does is enough
+            for me to start. Work happens in person or remotely. Where you are matters less than
+            whether the job is a good fit.
+          </p>
+          <div class="actions">
+            <a class="btn" href="/contact">Talk to me</a>
+            <a class="btn btn-ghost" href={`mailto:${site.email}`}>{site.email}</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</Base>

@@ -1,0 +1,9 @@
+---
+export function getStaticPaths() {
+  return ['patton-welding', 'maple-leaf-dental', 'bylers'].map((slug) => ({
+    params: { slug },
+  }));
+}
+
+return Astro.redirect('/');
+---
