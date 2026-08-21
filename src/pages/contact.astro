@@ -5,15 +5,15 @@ import { faqs, site } from '../data/site';
 
 <Base
   title="Contact"
-  description="Walk in or call. Tell me what the business does. No pitch deck."
+  description="Write what the business does. Email or the form. I reply with a straight answer."
   path="/contact"
 >
   <div class="wrap">
     <section class="page-hero">
-      <h1>Tell me about your site.</h1>
+      <h1>Write me.</h1>
       <p class="lede">
-        Or the Facebook page standing in for one. If a new site is not worth it for your business, I
-        will say so.
+        A few sentences about the business is enough. If a Rebuild is not worth the spend, I will say
+        that before any work starts.
       </p>
     </section>
 
@@ -24,7 +24,6 @@ import { faqs, site } from '../data/site';
           <p>
             <a href={`mailto:${site.email}`}>{site.email}</a>
           </p>
-          <p class="lede">I reply Monday–Friday.</p>
         </div>
         <form action={`https://formsubmit.co/${site.email}`} method="POST">
           <input type="hidden" name="_subject" value="Open Seam — new site" />
@@ -40,29 +39,26 @@ import { faqs, site } from '../data/site';
             <input type="email" name="email" required autocomplete="email" />
           </label>
           <label>
-            Phone
+            Phone <span class="optional">(optional)</span>
             <input type="tel" name="phone" autocomplete="tel" />
           </label>
           <label>
-            What is this about?
-            <select name="about">
-              <option value="Website rebuild">Website rebuild</option>
-              <option value="Something else">Something else</option>
-            </select>
-          </label>
-          <label>
-            How can I help?
-            <textarea name="message" rows="6" required placeholder="What the business does is enough."></textarea>
+            About the business
+            <textarea
+              name="message"
+              rows="6"
+              required
+              placeholder="Family practice in Traverse City. The site still looks like 2012."></textarea>
           </label>
           <p class="form-status" hidden></p>
-          <button class="btn" type="submit">Send the message</button>
+          <button class="btn" type="submit">Send</button>
         </form>
       </div>
     </section>
 
     <section class="band">
       <div class="split">
-        <h2>Questions people ask</h2>
+        <h2>Common questions</h2>
         <div>
           {
             faqs.map((faq) => (

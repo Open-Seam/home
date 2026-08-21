@@ -4,6 +4,8 @@ import { faqs, plans, prices, site, steps } from '../data/site';
 
 const money = (n: number) =>
   n.toLocaleString('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
+
+const care = plans.find((plan) => plan.common) ?? plans[0];
 ---
 
 <Base title={site.name} description={site.lede} path="/">
@@ -17,22 +19,25 @@ const money = (n: number) =>
         </h1>
         <p class="lede">{site.lede}</p>
         <div class="actions">
-          <a class="btn" href="/contact">Tell me about your site →</a>
+          <a class="btn" href="/contact">Start a Rebuild →</a>
           <a class="btn btn-ghost" href={`mailto:${site.email}`}>Or email {site.email}</a>
         </div>
       </div>
       <aside class="price-plate">
-        <p class="price-caption">One flat price</p>
+        <p class="price-caption">One published price</p>
         <p class="price-num">{money(prices.typical)}</p>
         <p class="price-copy">
           <span>{prices.typicalLabel}</span>
           <span>{prices.typicalNote}</span>
           <span>about a week</span>
         </p>
+        <p class="price-fine">
+          Long sites and catalogues get a number first, then that number holds — up to {money(prices.larger)}.
+        </p>
       </aside>
     </section>
 
-    <h2 class="sr-only">How it goes</h2>
+    <h2 class="sr-only">How a Rebuild works</h2>
     <ol class="steps">
       {
         steps.map((step, i) => (
@@ -46,60 +51,18 @@ const money = (n: number) =>
     </ol>
   </div>
 
-  <section class="band" id="price">
-    <div class="wrap split">
-      <h2>The number does not change.</h2>
-      <div>
-        <p class="intro">You see the finished site before you pay. Larger builds are quoted before I start, then fixed.</p>
-        <div class="price-pair">
-          <div>
-            <div class="price-num">{money(prices.typical)}</div>
-            <p class="price-label">{prices.typicalLabel}</p>
-            <p class="price-note">{prices.typicalNote}</p>
-          </div>
-          <div>
-            <div class="price-num"><small>to</small> {money(prices.larger)}</div>
-            <p class="price-label">{prices.largerLabel}</p>
-            <p class="price-note">{prices.largerNote}</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <section class="band" id="care">
     <div class="wrap">
-      <h2>Then, if you want it: monthly Care.</h2>
-      <p class="intro">
-        Optional — the site is yours either way. First month included. Cancel any month.
+      <p class="care-line">
+        After the Rebuild, Care is {money(care.price)}/mo if you want hosting, security, and two edits.
+        The first month is already in. Stop whenever. Skip Care and the site is still yours.
       </p>
-      <div class="plans">
-        {
-          plans.map((plan) => (
-            <div class="plan">
-              <div class="plan-name">
-                {plan.common && <span class="common">Most common</span>}
-                {plan.name}
-              </div>
-              <div class="plan-price">
-                {money(plan.price)}
-                <span>/mo</span>
-              </div>
-              <ul>
-                {plan.items.map((item) => (
-                  <li>{item}</li>
-                ))}
-              </ul>
-            </div>
-          ))
-        }
-      </div>
     </div>
   </section>
 
   <section class="band">
     <div class="wrap split">
-      <h2>Questions people ask</h2>
+      <h2>Common questions</h2>
       <div>
         {
           faqs.map((faq) => (

@@ -1,14 +1,16 @@
 # Open Seam
 
-Open Seam replaces outdated websites with a Rebuild the Owner can see before they pay, then optionally keeps the site under Care. Open Seam is Vincent B, speaking as I. Jobs start with a walk-in or a call. Vertical and geography are not constraints of the offer. This context is the studio itself — its offer, its customer, its site — not a client’s site.
+Open Seam replaces outdated websites with a Rebuild the Owner can see before they pay, then optionally keeps the site under Care. Open Seam is Joe, speaking as I. Jobs start with a walk-in or a call. Vertical and geography are not constraints of the offer. This context is the studio itself — its offer, its customer, its site — not a client’s site.
+
+Public copy must be original Open Seam voice. `buildwabisabi.com` was an early reference; do not reuse its sentences, section titles, FAQs, or distinctive phrases.
 
 ## Language
 
 **Open Seam**:
-The studio. One person. Speaks as I. Public name Vincent B. Email hello@openseam.studio.
+The studio. One person. Speaks as I. Public name Joe. Email hello@openseam.studio.
 _Avoid_: we, agency, the studio (as a name)
 
-**Vincent B**:
+**Joe**:
 The person who is Open Seam.
 _Avoid_: the team, founder (as a substitute for the name)
 

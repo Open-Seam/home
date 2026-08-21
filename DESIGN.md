@@ -182,7 +182,7 @@ Controls and fields use a small radius (`0.45rem`). The price plate uses `0.5rem
 
 ### Don't:
 - **Don't** revive cloth, stitch, rail, or a visible seam as chrome.
-- **Don't** add Work, testimonials, or a likeness of Vincent until they exist.
+- **Don't** add Work, testimonials, or a likeness of Joe until they exist.
 - **Don't** use we, agency, or “the studio” as a name.
 - **Don't** put a kicker above a heading.
 - **Don't** apply the price plate’s leading bar to other containers.
